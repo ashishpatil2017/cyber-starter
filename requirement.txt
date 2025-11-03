@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy[asyncio]
+psycopg2-binary
+dishka
+temporalio
